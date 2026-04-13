@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\Movie recommendation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F13FA253-8F44-4286-AA55-C34F68FE3B24}|Movie recommendation\\Movie recommendation.csproj|c:\\users\\user\\source\\repos\\movie recommendation\\movie recommendation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F13FA253-8F44-4286-AA55-C34F68FE3B24}|Movie recommendation\\Movie recommendation.csproj|solutionrelative:movie recommendation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F13FA253-8F44-4286-AA55-C34F68FE3B24}|Movie recommendation\\Movie recommendation.csproj|c:\\users\\user\\source\\repos\\movie recommendation\\movie recommendation\\generics\\repositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F13FA253-8F44-4286-AA55-C34F68FE3B24}|Movie recommendation\\Movie recommendation.csproj|solutionrelative:movie recommendation\\generics\\repositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F13FA253-8F44-4286-AA55-C34F68FE3B24}|Movie recommendation\\Movie recommendation.csproj|c:\\users\\user\\source\\repos\\movie recommendation\\movie recommendation\\movie recommendation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F13FA253-8F44-4286-AA55-C34F68FE3B24}|Movie recommendation\\Movie recommendation.csproj|solutionrelative:movie recommendation\\movie recommendation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F13FA253-8F44-4286-AA55-C34F68FE3B24}|Movie recommendation\\Movie recommendation.csproj|c:\\users\\user\\source\\repos\\movie recommendation\\movie recommendation\\helpers\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F13FA253-8F44-4286-AA55-C34F68FE3B24}|Movie recommendation\\Movie recommendation.csproj|solutionrelative:movie recommendation\\helpers\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F13FA253-8F44-4286-AA55-C34F68FE3B24}|Movie recommendation\\Movie recommendation.csproj|c:\\users\\user\\source\\repos\\movie recommendation\\movie recommendation\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F13FA253-8F44-4286-AA55-C34F68FE3B24}|Movie recommendation\\Movie recommendation.csproj|solutionrelative:movie recommendation\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F13FA253-8F44-4286-AA55-C34F68FE3B24}|Movie recommendation\\Movie recommendation.csproj|c:\\users\\user\\source\\repos\\movie recommendation\\movie recommendation\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F13FA253-8F44-4286-AA55-C34F68FE3B24}|Movie recommendation\\Movie recommendation.csproj|solutionrelative:movie recommendation\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F13FA253-8F44-4286-AA55-C34F68FE3B24}|Movie recommendation\\Movie recommendation.csproj|c:\\users\\user\\source\\repos\\movie recommendation\\movie recommendation\\extensions\\movieextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F13FA253-8F44-4286-AA55-C34F68FE3B24}|Movie recommendation\\Movie recommendation.csproj|solutionrelative:movie recommendation\\extensions\\movieextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Movie recommendation\\Movie recommendation\\Helpers\\Helper.cs",
+              "RelativeDocumentMoniker": "Movie recommendation\\Helpers\\Helper.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Movie recommendation\\Movie recommendation\\Helpers\\Helper.cs",
+              "RelativeToolTip": "Movie recommendation\\Helpers\\Helper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:36:38.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Repositories.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Movie recommendation\\Movie recommendation\\Generics\\Repositories.cs",
+              "RelativeDocumentMoniker": "Movie recommendation\\Generics\\Repositories.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Movie recommendation\\Movie recommendation\\Generics\\Repositories.cs",
+              "RelativeToolTip": "Movie recommendation\\Generics\\Repositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:33:12.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Movie recommendation\\Movie recommendation\\Models\\Genre.cs",
+              "RelativeDocumentMoniker": "Movie recommendation\\Models\\Genre.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Movie recommendation\\Movie recommendation\\Models\\Genre.cs",
+              "RelativeToolTip": "Movie recommendation\\Models\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:31:57.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Movie recommendation\\Movie recommendation\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "Movie recommendation\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Movie recommendation\\Movie recommendation\\Models\\Movie.cs",
+              "RelativeToolTip": "Movie recommendation\\Models\\Movie.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:31:43.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Movie recommendation",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Movie recommendation\\Movie recommendation\\Movie recommendation.csproj",
+              "RelativeDocumentMoniker": "Movie recommendation\\Movie recommendation.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Movie recommendation\\Movie recommendation\\Movie recommendation.csproj",
+              "RelativeToolTip": "Movie recommendation\\Movie recommendation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-13T10:22:26.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Movie recommendation\\Movie recommendation\\Program.cs",
+              "RelativeDocumentMoniker": "Movie recommendation\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Movie recommendation\\Movie recommendation\\Program.cs",
+              "RelativeToolTip": "Movie recommendation\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:21:06.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MovieExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Movie recommendation\\Movie recommendation\\Extensions\\MovieExtensions.cs",
+              "RelativeDocumentMoniker": "Movie recommendation\\Extensions\\MovieExtensions.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Movie recommendation\\Movie recommendation\\Extensions\\MovieExtensions.cs",
+              "RelativeToolTip": "Movie recommendation\\Extensions\\MovieExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T10:31:01.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
